@@ -1,0 +1,160 @@
+
+table{
+    border-radius:0.5em; 
+    background-color: black;
+    padding: 0;
+    margin: 0%;
+    
+    font-family:monospace;//'Courier New', Courier, monospace ;
+    border-collapse: collapse;
+
+}
+.lineatemporal{
+    padding: 0em;
+    border-collapse:separate;
+}
+th{
+    border-radius:0em;
+    color: black;
+    padding: 0em;
+    
+}
+td{
+    border-radius:0em;
+    color: black;
+    padding: 0; 
+    font-size: 0.7rem;
+}
+
+.triasico{
+    background-color: #812B92;
+    border-top-left-radius: 0.5em;
+}
+    .triasicosuperior{
+        background-color: #BD8CC3;  
+    }
+        .triasico-subsuperior-car{
+            background-color: #C99BCB;
+        }
+        .triasico-subsuperior-nor{
+            background-color: #D6AAD3;
+        }
+        .triasico-subsuperior-rha{
+            background-color: #E3B9DB;
+        }
+    .triasicomedio{
+        background-color: #B168B1;
+    }
+        .triasico-submedio-ani{
+            background-color: #BC75B7; 
+        }
+        .triasico-submedio-lad{
+            background-color: #C983BF; 
+        }
+    .triasicoinferior{
+        background-color: #983999;
+    }
+        .triasico-subinferior-ind{
+            background-color: #A4469F;
+            border-bottom-left-radius: 0.5em;
+        }
+        .triasico-subinferior-ole{
+            background-color: #B051A5;
+            
+        }
+
+
+.jurasico{
+    background-color: #34B2C9;
+   
+}
+    .jurasicosuperior{
+        background-color: #B3E3EE;
+    }
+        .jurasico-subsuperior-oxf{
+            background-color: #BFE7F1;
+        }
+        .jurasico-subsuperior-kim{
+            background-color: #CCECF4;
+        }
+        .jurasico-subsuperior-tit{
+            background-color: #D9F1F7;
+        }
+    .jurasicomedio{
+        background-color: #80CFD8;
+    }
+        .jurasico-submedio-aal{
+            background-color: #9AD9DD;
+        }
+        .jurasico-submedio-baj{
+            background-color: #A6DDE0;
+        }
+        .jurasico-submedio-bat{
+            background-color: #B3E2E3;
+        }
+        .jurasico-submedio-cal{
+            background-color: #BFE7E5;
+        }
+    .jurasicoinferior{
+        background-color: #42AED0;
+    }
+        .jurasico-subinferior-het{
+            background-color: #4EB3D3;
+        }
+        .jurasico-subinferior-sin{
+            background-color: #67BCD8;
+        }
+        .jurasico-subinferior-pli{
+            background-color: #80C5DD;
+        }
+        .jurasico-subinferior-toa{
+            background-color: #99CEE3;
+        }
+
+.cretasico{
+    background-color: #7FC64E;
+  border-top-right-radius: 0.5em;
+}
+    .cretasicoinferior{
+        background-color: #8CCD57;
+    }
+        .cretasico-subinferior-ber{
+            background-color: #8CCD60;
+        }
+        .cretasico-subinferior-val{
+            background-color: #99D36A;
+        }
+        .cretasico-subinferior-hau{
+            background-color: #A6D975;
+        }
+        .cretasico-subinferior-bar{
+            background-color: #B3DF7F;
+        }
+        .cretasico-subinferior-apt{
+            background-color: #BFE48A;
+        }
+        .cretasico-subinferior-alb{
+            background-color: #CCEA97;
+        }
+    .cretasicosuperior{
+        background-color: #A6D84A;
+    }
+        .cretasico-subsuperior-cen{
+            background-color: #B3DE53;
+        }
+        .cretasico-subsuperior-tur{
+            background-color: #BFE35D;
+        }
+        .cretasico-subsuperior-con{
+            background-color: #CCE968;
+        }
+        .cretasico-subsuperior-san{
+            background-color: #D9EF74;
+        }
+        .cretasico-subsuperior-cam{
+            background-color: #E6F47F;
+        }
+        .cretasico-subsuperior-maa{
+            background-color: #F2FA8C;
+            border-bottom-right-radius: 0.5em;
+        }
